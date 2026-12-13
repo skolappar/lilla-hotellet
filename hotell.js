@@ -55,7 +55,7 @@ export const LEVELS = [
   {
     n: 4, name: 'Vilket rum?', short: 'Läs av rummet', kind: 'read', count: 6,
     intro: 'En gäst vinkar från sitt rum. Vilket nummer har rummet?',
-    learned: 'Det här kan du nu: skriva rumsnumret när du ser var rummet ligger.',
+    learned: 'Det här kan du nu: läsa av rumsnumret när du ser var rummet ligger.',
   },
 ];
 
